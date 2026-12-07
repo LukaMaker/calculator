@@ -24,7 +24,7 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
   <main name="main"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
-    <a name="simlimit" val="50000"/>
+    <a name="simlimit" val="5000000"/>
     <a name="simrand" val="0"/>
   </options>
   <mappings>
